@@ -1,0 +1,3 @@
+# Keep the Cloudflare test address out of search results.
+https://:worker.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
