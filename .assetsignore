@@ -1,0 +1,10 @@
+# Publish only the website itself. Everything else in the repository is ignored.
+/*
+!/index.html
+!/login.html
+!/favicon.ico
+!/favicon-16x16.png
+!/favicon-32x32.png
+!/apple-touch-icon.png
+!/quotizz-logo-horizontal.png
+!/_headers

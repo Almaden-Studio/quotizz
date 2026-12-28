@@ -1,0 +1,20 @@
+{
+	// Cloudflare Workers settings. There is no build step.
+	// The login needs two secrets, set in the Cloudflare dashboard: SITE_PASSWORD and COOKIE_SECRET.
+	"name": "quotizz",
+	"main": "worker.js",
+	"compatibility_date": "2026-12-17",
+	// Lets the login code read the secrets from process.env, as it does on Vercel.
+	"compatibility_flags": ["nodejs_compat"],
+	// Keeps the free workers.dev test address on.
+	"workers_dev": true,
+	"assets": {
+		// .assetsignore lists what gets published from this folder.
+		"directory": ".",
+		"binding": "ASSETS",
+		// Every request goes through the password check before any file is served.
+		"run_worker_first": true,
+		// Serves files only at their exact names, so no page skips the check under another address.
+		"html_handling": "none"
+	}
+}
